@@ -2,6 +2,16 @@ This module utilises the code from [Opasnet](http://en.opasnet.org/w/Health_impa
 
 ![Insight network of health impact assessment](http://en.opasnet.org/en-opwiki/images/a/ac/Health_impact_assessment_model.svg)
 
+Dimensions used with different nodes (dimensions in parentheses are only used sometimes):
+* Emissions: pollutant, (time)
+* Exposure: pollutant-->exposure, (age_group, time, gender)
+* Unit risk, Relative risk: exposure, response, (age_group, gender)
+* Fraction exposed: (age_group, gender, time)
+* Population: age_group, (gender, time)
+* Case burden: (age_group)
+* Population attributable fraction: response, exposure, (age_group, gender, time)
+* Disease burden, Attributable disease burden: response, exposure, age_group, (gender, time)
+
 ## HIA code from Opasnet
 
 The functions below are those of the respective ovariables in the Opasnet Health Impact Assessment (HIA) model. If the function just return zero, this implies that the result of that ovariable must come from data rather than modelling from upstream ovariables.
